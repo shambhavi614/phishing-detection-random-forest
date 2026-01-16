@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Phishing Detection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h1>🔐 AI Phishing Detection</h1>
+    <p class="subtitle">
+        Enter a website URL to check whether it is <b>Safe</b> or <b>Phishing</b>
+    </p>
+
+    <input type="text" id="urlInput" placeholder="https://example.com">
+
+    <button onclick="checkURL()">Analyze URL</button>
+
+    <div id="loading" class="loading">Analyzing...</div>
+    <div id="result"></div>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
